@@ -21,7 +21,7 @@
     </div>
 
     <!-- Header -->
-    <header id="main-header" class="scrolled">
+    <header id="main-header">
         <div class="logo">
             <a href="index.html" style="display: flex; align-items: center; text-decoration: none; color: inherit;">
                 <img src="images/logo.png" alt="GLOWCARE Logo">
@@ -68,13 +68,69 @@
         </div>
     </header>
 
-    <!-- Static Page Title -->
-    <section class="section bg-light" style="padding-top: 150px; padding-bottom: 50px;">
-        <div class="section-title">
-            <span class="serif" style="color: var(--accent-dark); font-size: 1.2rem;">Collection</span>
-            <h2>Organic Haircare</h2>
-            <div class="divider"></div>
-            <p>Revitalize your tresses with the same superfood power. Pure, potent, and transformative ingredients for thick, lustrous growth.</p>
+    <!-- Hero Slider -->
+    <section class="hero hero-haircare">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" style="background-image: url('images/hair-hero-1.png');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">Organic Haircare Collection</span>
+                    <h2>Organic Haircare</h2>
+                    <p>Revitalize your tresses with the same superfood power. Pure, potent, and transformative ingredients for thick, lustrous growth.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn">Shop Collection</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide" style="background-image: url('images/hair-hero-2.png');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">Botanical Nourishment</span>
+                    <h2>Nourish & Restore</h2>
+                    <p>Deeply hydrate and restore your hair's natural vitality with our organic botanical infusions.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3: Three models -->
+            <div class="hero-slide" style="background-image: url('images/hair-hero-3.png');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">For All Hair Types</span>
+                    <h2>Thick & Lustrous</h2>
+                    <p>Designed for every strand. Achieve salon-grade results with the purity of nature.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 4: Flowers/Foam -->
+            <div class="hero-slide" style="background-image: url('images/hair-hero-4.png');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">Wellness Rituals</span>
+                    <h2>Pure & Transformative</h2>
+                    <p>The healing power of ancient botanicals for the lustrous hair you deserve.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn">See Results</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Nav -->
+        <div class="hero-nav">
+            <button class="nav-prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="nav-next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
         </div>
     </section>
 
