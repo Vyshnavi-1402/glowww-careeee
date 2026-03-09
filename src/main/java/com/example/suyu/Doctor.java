@@ -4,6 +4,8 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.Lob;
+import jakarta.persistence.Column;
 
 @Entity
 public class Doctor {
@@ -24,13 +26,25 @@ public class Doctor {
     private String city;
     private String timings;
     private String mapsLink;
+    @Lob
+    @Column(columnDefinition = "LONGTEXT")
     private String documentPath;
+
+    @Lob
+    @Column(columnDefinition = "LONGTEXT")
     private String imagePath;
+
     private String status;
     private String joinedDate;
     private String licenseNumber;
     private String medicalCouncilName;
+
+    @Lob
+    @Column(columnDefinition = "LONGTEXT")
     private String licenseCertificatePath;
+
+    @Lob
+    @Column(columnDefinition = "LONGTEXT")
     private String medicalCertificatePath;
 
     // Getters and Setters
